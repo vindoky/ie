@@ -1,4 +1,7 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Staff Offensive Security Engineer,Full-time,,6 - 10 Years,Ireland,"Technology, Information and Internet",2026-10-05,2027-03-22,"About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web 3, Artificial Intelligence, and i Gaming. We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency i Gaming platforms, our standard is excellence. We move fast, but we build for the long term. If you are looking to work alongside a team that values deep technical expertise, thoughtful system design, and product ownership, Block Labs is where you belong. The role We run real-time gaming and entertainment platforms with payments that move real money, including digital assets, and desktop and mobile clients used by players around the world. When security fails here, money is at stake. You will be the first engineer in the company dedicated to security, and the person whose job is to break our systems before someone else does. We don’t hire into squads. We work as a small number of very strong individual contributors, each owning an outcome end to end and working with AI agents at a pace that used to take a team. You get an outcome and constraints, not a backlog: you decide what to attack, prove what you find, propose the fix and stay on it until it is verified closed. Everyone, from developers to QA, takes part in security, and much of our review already runs through agents. You bring the focus and the depth nobody else has. Key Responsibilities: Attack everything we run: web apps, APIs, payment and wallet flows, cloud infrastructure, and our desktop and mobile clients. Reverse engineer client applications and their traffic, tamper with them, and find where the server trusts what it shouldn’t. Go after business logic, not only the usual lists: race conditions, balance and bonus abuse, deposit and withdrawal flows, trust between our services and third-party providers. Turn every finding into a short report with a working proof and a proposed fix, and follow it until it is verified closed in production. Review new third-party integrations before they go live. Work with AI agents every day as your main way of working: automated review, attack tooling, and regression checks so a fixed issue never comes back. Own the security backlog and its priorities, propose the initiatives that raise our bar, and be part of any serious security incident. About You: 6+ years in offensive security (pentesting, red teaming, bug bounty or product security), with hands-on exploitation, not scanner output. You have found and proven real vulnerabilities in production systems, and you can say exactly what you found, how you proved it and what changed because of it. Strong in web and API security, and at home in cloud environments (AWS, Cloudflare). You have reverse engineered client applications: traffic interception, protocol analysis, app or binary tampering. You read code fluently (Go, Type Script or similar) and can write the fix, not just the ticket. AI agents are how you work, not a helper. You have your own setup and can say precisely where agents find real issues, where they produce plausible but wrong findings, and how you tell the difference. You write findings developers act on: short, evidenced, ranked by real impact. You thrive with autonomy and light process: find, prioritise, prove, follow through. Strong command of written and verbal English Nice to have Background in payments, wallets, custody, fintech or crypto. Experience with real-time gaming and entertainment platforms, anti-cheat or fraud. Public CVEs, a bug bounty record, CTFs, talks or tools you built. OSCP, OSWE, OSEP or similar. Evidence counts more than certificates What this role is not Not compliance, audits or policy writing. Not running scanners and forwarding the output. Not a SOC or monitoring role. Not a management role. Influence comes from what you find and what gets fixed. What kind of culture can I expect? Mature, mission-driven, and low-ego. We value clarity over noise, outcomes over theatrics, and pace without chaos. If you’re one of the smartest minds in your craft and want to build with other experts, you’ll feel at home here.",bulgariamarketing@blocklabs.io,https://bg.linkedin.com/company/block-labs-web3,Block Labs,https://cdn.prod.website-files.com/638f30ab24df2d51f325f1d0/638f30ab24df2d4ac425f206_logo-footer.svg,"Technology, Information and Internet",2022,Privately Held,https://www.blocklabs.io,Sofia,"Block Labs incubates, invests, and accelerates Web3 projects. We are a diverse team that fosters innovation and development, sharing a passion for advancing blockchain-driven projects.
+
+Our portfolio includes decentralized finance (DeFi), digital asset management, and gaming ecosystems, aiming to reshape the future.",https://ie.linkedin.com/jobs/view/staff-offensive-security-engineer-at-block-labs-4504051335,2027-03-22,
 Pre-Sales Engineering Manager,Full-time,,6 - 10 Years,"Dublin, County Dublin, Ireland",Staffing and Recruiting,2026-12-08,2027-03-22,"Senior Manager – Pre-Sales Engineering | Data Centres & Critical Power Location: Ireland Salary: €90, 000 - €110, 000 + Car + 25% Bonus + Benefits Package We are working with a leading global provider of data centre and critical power solutions looking to appoint an experienced Senior Manager – Pre-Sales Engineering to lead a team of 10–15 engineers supporting major projects across EMEA. Key Responsibilities Lead and develop a multidisciplinary Pre-Sales Engineering team. Oversee technical proposals from RFQ through design and engineering handover. Provide technical leadership across MV/LV power distribution, switchgear, Power SKIDs and modular data centres. Manage engineering resources, technical standards and project priorities. Work closely with Sales, Engineering and Manufacturing teams. Drive engineering efficiency, standardisation and continuous improvement. Requirements 10+ years' experience in electrical engineering, critical power or pre-sales engineering. 3+ years' experience managing engineering teams. Strong knowledge of MV/LV switchgear, power distribution and electrical design. Experience within data centres or mission-critical infrastructure. Understanding of SLDs, protection coordination and IEC/IEEE standards. Package€90, 000 - €110, 000 Basic Company Car 25% Bonus Benefits Interested in hearing more? luke. alliband@clear-er. com.",kj@i.hy,https://uk.linkedin.com/company/clearengineeringrecruitment,Clear.,https://media.licdn.com/dms/image/v2/C560BAQEb28Qi8K3orQ/company-logo_200_200/company-logo_200_200/0/1630585436908/clearengineeringrecruitment_logo?e=2147483647&v=beta&t=QTmgZGn1FeZpVNzDvNfl77oefzjsXUCq7_ut-Q6-Kqc,Staffing and Recruiting,2017,Privately Held,https://www.clear-er.com,"London, England","Clear are a data center and energy infrastructure talent consultancy specialising in engineering, white collar construction, through to C-Suite on both permanent and contract across EMEA, North America & APAC. 
 
 London | Dubai | Austin
@@ -7078,74 +7081,3 @@ Benefits platform.
 Join Us:
 At SGS we believe in innovation, collaboration, and continuous improvement. We offer a supportive and inclusive work environment that encourages professional growth and personal development.",https://jobs.smartrecruiters.com/SGS/744000166643394-global-technical-reviewer-mdsap?oga=true,,SGS,,Medical Device,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
 At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.",https://jobs.smartrecruiters.com/SGS/744000166643394-global-technical-reviewer-mdsap,,
-Safe Electric Inspector,Full-time,"Essential Requirements
-• Qualified Electrician (National Craft Certificate or equivalent) as a minimum.
-• Extensive working knowledge of IS 10101 National Rules for Electrical Installations.
-• Proven practical experience in electrical installation, inspection, testing and certification.
-• Full clean driving licence and willingness to travel.
-• Strong communication, report-writing and IT skills, including the ability to use inspection and reporting systems.
-• Confidence in assessing installations and engaging with Registered Electrical Contractors.
-• Ability to work independently and as part of a wider inspection team, with strong attention to detail and commitment to technical and regulatory standards.
-All candidates must be eligible to work in Ireland.
-Desirable Requirements
-• Experience in electrical inspections, audits or compliance assessments.
-• Knowledge of the Safe Electric regulatory framework.
-• Experience interpreting standards, regulations and technical guidance documents.
-• Additional qualifications in inspection, testing, quality assurance or electrical safety.
-To be considered for this role, you must hold a valid and eligible work permit or visa that authorizes you to work in Ireland.",Mid-Senior Level,"Naas, , Ireland",Other,2026-12-11,,"Job Title:
-Safe Electric Inspector
-Job Type:
-Permanent
-Location:
-Naas
-Hours:
-40
-Salary:
-€63536.55
-Industry:
-Industries & Environment
-SGS is seeking a Safe Electric Inspector to join its inspection team, carrying out inspections and audits of Registered Electrical Contractors (RECs) under the Safe Electric scheme. The role involves assessing electrical installations, reviewing certification and ensuring compliance with relevant technical and regulatory requirements.
-Working alongside experienced inspectors, you will apply inspection criteria consistently and impartially, provide technical guidance where appropriate, and engage confidently and professionally with contractors and stakeholders.
-KEY RESPONSIBILITIES
-• Carry out inspections and audits of Registered Electrical Contractors in accordance with Safe Electric procedures and policies.
-• Assess electrical installations against IS 10101 and associated technical requirements, applying the CRU Criteria Document consistently.
-• Prepare clear, accurate inspection reports and supporting documentation using the Safe Electric inspection platform and related digital systems.
-• Engage professionally with contractors, customers and stakeholders, providing technical guidance and escalating technical or regulatory concerns where required.
-• Collaborate with fellow inspectors to support consistent interpretation of standards and inspection outcomes.
-• Represent SGS and the Safe Electric scheme professionally and impartially, and travel throughout the assigned region as required.
-
-Essential Requirements
-• Qualified Electrician (National Craft Certificate or equivalent) as a minimum.
-• Extensive working knowledge of IS 10101 National Rules for Electrical Installations.
-• Proven practical experience in electrical installation, inspection, testing and certification.
-• Full clean driving licence and willingness to travel.
-• Strong communication, report-writing and IT skills, including the ability to use inspection and reporting systems.
-• Confidence in assessing installations and engaging with Registered Electrical Contractors.
-• Ability to work independently and as part of a wider inspection team, with strong attention to detail and commitment to technical and regulatory standards.
-All candidates must be eligible to work in Ireland.
-Desirable Requirements
-• Experience in electrical inspections, audits or compliance assessments.
-• Knowledge of the Safe Electric regulatory framework.
-• Experience interpreting standards, regulations and technical guidance documents.
-• Additional qualifications in inspection, testing, quality assurance or electrical safety.
-To be considered for this role, you must hold a valid and eligible work permit or visa that authorizes you to work in Ireland.
-
-What We Offer
-At SGS, we believe in recognising and rewarding our employees for their hard work and commitment.
-As part of our team, you'll be eligible for:
-Pension Scheme & Life Assurance
-Company vehicle
-22 Days Annual Leave
-, increasing with service, plus bank holidays
-Length of Service Awards
-Health & Wellbeing Initiatives
-Bike to Work Scheme
-Ready to Join Us?
-If you have customer service experience and enjoy helping people,
-we'd love to hear from you!
-Apply now
-to be considered for the Safe Electric Inspector position at SGS.
-If you are selected for an interview or further consideration, we will contact you directly.
-Equal Opportunities
-SGS is an Equal Opportunity Employer. We recruit, hire, train and promote individuals without regard to race, colour, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, protected veteran status or any other characteristic protected by law.",https://jobs.smartrecruiters.com/SGS/744000166661400-safe-electric-inspector?oga=true,,SGS,,Consumer Services,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 100,000 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world. Our brand promise – when you need to be sure – underscores our commitment to trust, integrity and reliability.
-SGS's Industries & Environment services help businesses ensure safety, sustainability and compliance through testing, inspection, certification and consulting, supporting sectors from manufacturing to infrastructure and environmental management.",https://jobs.smartrecruiters.com/SGS/744000166661400-safe-electric-inspector,,
